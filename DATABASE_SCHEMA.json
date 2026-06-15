@@ -1,0 +1,23 @@
+{
+  "conversations_collection_blueprint": {
+    "session_id": "String (UUIDv4 mapped from client cookie)",
+    "timestamp": "ISODate",
+    "user_query": "String",
+    "simulated_lookup_performed": "Boolean (True if inventory check was feigned)",
+    "matched_intent": "String",
+    "match_confidence": "Float",
+    "bot_response": "String",
+    "total_tokens": "Integer"
+  },
+  "session_summaries_blueprint": {
+    "session_id": "String (Unique Key)",
+    "summary": "String (Rolling Snowball Summary)",
+    "last_updated": "ISODate"
+  },
+  "unhandled_queries_collection_blueprint": {
+    "session_id": "String",
+    "timestamp": "ISODate",
+    "raw_unhandled_query": "String",
+    "highest_perceived_match_score": "Float"
+  }
+}

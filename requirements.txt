@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+motor
+pydantic
+thefuzz[speedup]
+httpx
+openai
+swarm
+python-dotenv
+tiktoken
